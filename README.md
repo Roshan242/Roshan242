@@ -21,6 +21,13 @@
 <a href="https://twitter.com/yourprofile" target="blank">
   <img align="center" src="https://skillicons.dev/icons?i=twitter" height="40" />
 </a>
+<a href="https://Gmail.com/yourprofile" target="blank">
+  <img align="center" src="https://skillicons.dev/icons?i=gmail" height="40" />
+</a>
+<a href="https://instagram.com/yourprofile" target="blank">
+  <img align="center" src="https://skillicons.dev/icons?i=instagram" height="40" />
+</a>
+  
 </p>
 
 ---
