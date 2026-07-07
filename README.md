@@ -8,7 +8,7 @@
 - 🌱 I’m learning **[Technology/Skill]**
 - 👯 I’m looking to collaborate on **Open Source Projects**
 - 💬 Ask me about **coding languages**
-- 📫 Reach me at: **roshanmunda242gmail.com**
+- 📫 Reach me at: roshanmunda242@gmail.com
 - ⚡ Fun fact: **[Something interesting about you]**
 
 ---
