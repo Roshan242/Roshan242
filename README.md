@@ -4,7 +4,7 @@
 ---
 
 ### 👨‍💻 About Me
-- 🔭 I’m currently working on **[Your Project Name]**
+- 🔭 I’m currently working on sentinel_edge_ai
 - 🌱 I’m learning **[Technology/Skill]**
 - 👯 I’m looking to collaborate on **Open Source Projects**
 - 💬 Ask me about **coding languages**
