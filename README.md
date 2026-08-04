@@ -1,72 +1,55 @@
-<h1 align="center">Hi 👋, I'm Roshan Munda</h1>
-<h3 align="center">🚀 Passionate Developer | 💡 Tech Enthusiast | 🌱 Lifelong Learner</h3>
+# Hi there, I'm Roshan Munda 👋
+### Computer Science & Engineering Student | Full-Stack & Software Developer
 
 ---
 
-### 👨‍💻 About Me
-- 🔭 I’m currently working on sentinel_edge_ai
-- 🌱 I’m learning **[Technology/Skill]**
-- 👯 I’m looking to collaborate on **Open Source Projects**
-- 💬 Ask me about **coding languages**
-- 📫 Reach me at: roshanmunda242@gmail.com
-- ⚡ Fun fact: **[Something interesting about you]**
+### 💫 About Me
+- 🔭 **Currently working on:** sentinel_edge_ai
+- 🌱 **Learning & Improving:** Advanced Data Structures, System Design & Cloud Deployment
+- 🎯 **Looking for:** Software Development Engineer (SDE) Internships & Entry-level Roles
+- ⚡ **Fun Fact:** I love building practical tech solutions and tracking optimized performance.
 
 ---
 
-### 🌐 Connect with Me
-<p align="left">
-<a href="https://linkedin.com/in/yourprofile" target="blank">
-  <img align="center" src="https://skillicons.dev/icons?i=linkedin" height="40" />
-</a>
-<a href="https://twitter.com/yourprofile" target="blank">
-  <img align="center" src="https://skillicons.dev/icons?i=twitter" height="40" />
-</a>
-<a href="https://Gmail.com/yourprofile" target="blank">
-  <img align="center" src="https://skillicons.dev/icons?i=gmail" height="40" />
-</a>
-<a href="https://instagram.com/yourprofile" target="blank">
-  <img align="center" src="https://skillicons.dev/icons?i=instagram" height="40" />
-</a>
-  
-</p>
+### 🛠️ Tech Stack & Tools
+
+**Languages & Backend**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Frameworks & Databases**
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+**Developer Tools & Platforms**
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ---
 
-### 🛠️ Languages and Tools
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,java,mongodb,git" />
-</p>
+### 📊 GitHub Analytics
 
----
-
-### 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Roshan242&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Roshan242&layout=compact&theme=tokyonight&hide_border=true&hide=html,css" width="48%" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Roshan242&theme=tokyonight&hide_border=true" width="98%" alt="GitHub Streak" />
 </p>
 
 ---
 
-### 🔥 Top Languages
+### 📬 Connect with Me
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-### 🏆 Achievements
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=onedark" />
-</p>
-
----
-
-### ✨ Quote
-> "Code. Learn. Build. Repeat."
-
----
-
-### 🐍 Contribution Snake
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg" />
+  <a href="mailto:roshanmunda242@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
 </p>
