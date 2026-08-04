@@ -42,10 +42,28 @@
 - ⭐️ **Total Stars Received:** [![Stars](https://img.shields.io/github/stars/Roshan242?style=flat-square&color=ffb400)](https://github.com/Roshan242)
 - ⚡ **Account Created:** June 2021
 
-### 📬 Connect with Me
+# 📬 Connect with Me
 
 <p align="center">
-  <a href="mailto:roshanmunda242@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  <a href="mailto:your.email@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
+
+---
+
+### Alternative Layouts
+
+<!-- Option 1: Inline Icon with Direct Text Link -->
+<p>
+  <a href="mailto:your.email@gmail.com">
+    <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/gmail/gmail.png" width="22" height="22" align="center" alt="Gmail logo" />
+    <b>Send me an email:</b> your.email@gmail.com
+  </a>
+</p>
+
+<!-- Option 2: Minimal Flat Badge -->
+<a href="mailto:your.email@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Badge" />
+</a>
+
