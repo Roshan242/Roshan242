@@ -35,14 +35,12 @@
 
 ### 📊 GitHub Analytics
 
-### 📊 GitHub Analytics
+[![Roshan's GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=Roshan242&theme=github-dark)](https://github.com/Roshan242)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Roshan242&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Roshan242&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Roshan242&theme=tokyonight&hide_border=true)
-
+- 🐙 **GitHub Profile:** [github.com/Roshan242](https://github.com/Roshan242)
+- 📦 **Public Repositories:** [![Repositories](https://img.shields.io/github/repositories/Roshan242?style=flat-square&color=2bbc8a)](https://github.com/Roshan242?tab=repositories)
+- ⭐️ **Total Stars Received:** [![Stars](https://img.shields.io/github/stars/Roshan242?style=flat-square&color=ffb400)](https://github.com/Roshan242)
+- ⚡ **Account Created:** June 2021
 
 ### 📬 Connect with Me
 
