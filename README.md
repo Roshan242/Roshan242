@@ -2,8 +2,6 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0f172a,30:2563eb,70:06b6d4,100:22d3ee&text=Roshan%20Munda&fontColor=ffffff&fontSize=48&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Enthusiast%20%7C%20Open%20to%20SDE%20Internships&descAlignY=58"/>
 </p>
 
-<div align="center">
-
 ### Full Stack Developer • AI Enthusiast • Open to SDE Internships
 
 <p>
