@@ -1,322 +1,263 @@
-<!-- ========================================= -->
-<!--               HEADER IMAGE               -->
-<!-- ========================================= -->
-
 <p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0F2027,50:203A43,100:2C5364&text=Roshan%20Munda&fontColor=ffffff&fontSize=55&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20|%20AI%20Enthusiast%20|%20Open%20to%20SDE%20Roles&descAlignY=60"/>
-
+  <img src="./assets/banner.svg" width="100%" alt="Roshan Munda Banner">
 </p>
 
----
+<div align="center">
 
-<h1 align="center">
+### Full Stack Developer • AI Enthusiast • Open to SDE Internships
 
-Hi 👋 I'm Roshan Munda
+<p>
+  <a href="https://github.com/Roshan242">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 
-</h1>
+  <a href="https://www.linkedin.com/in/roshanmunda">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 
-<h3 align="center">
+  <a href="mailto:roshanmunda242@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 
-🚀 Full Stack Developer | AI Developer | Computer Science Student
+  <a href="#">
+    <img src="https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
 
-</h3>
-
----
-
-<p align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=00E6FF&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;Building+Sentinel+Edge+AI;React+%7C+Node.js+%7C+MongoDB;Learning+System+Design;Open+to+Software+Developer+Roles"/>
-
+  <a href="./docs/Roshan_Munda_Resume.pdf">
+    <img src="https://img.shields.io/badge/Resume-16A34A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
+  </a>
 </p>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&pause=1000&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;Building+Sentinel+Edge+AI;React+%7C+Node.js+%7C+TypeScript;Learning+Cloud+%26+System+Design;Always+Learning+Something+New" />
 
-<p align="center">
-
-<a href="mailto:roshanmunda242@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="#">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
-</a>
-
-</p>
+</div>
 
 ---
 
-# 👨‍💻 About Me
+# 🚀 About Me
 
-```java
-class RoshanMunda {
+I'm a passionate **Full Stack Developer** and **B.Tech Computer Science student** who enjoys building practical software for real-world problems.
 
- String role = "Full Stack Developer";
+My primary focus is on creating scalable web applications, backend systems, and AI-powered products.
 
- String college = "Usha Martin University";
-
- int graduation = 2027;
-
- String project = "Sentinel Edge AI";
-
- String[] interests = {
-     "Backend Development",
-     "AI",
-     "Cloud",
-     "System Design",
-     "Cyber Security"
- };
-
-}
-```
+Currently, I'm developing **Sentinel Edge AI**, a smart surveillance platform that combines modern web technologies with intelligent monitoring features.
 
 ---
 
-# 🚀 Current Focus
+## 🎓 Education
 
-✔ Building **Sentinel Edge AI**
+**Bachelor of Technology (Computer Science & Engineering)**
 
-✔ Learning **Advanced Backend Development**
+🏫 Usha Martin University
 
-✔ Improving **System Design**
-
-✔ Exploring **Cloud Deployment**
-
-✔ Looking for **Software Development Internship**
+📅 Expected Graduation: **2027**
 
 ---
 
-# 💼 Featured Project
+# 💼 Currently Working On
 
-# 🛡️ Sentinel Edge AI
+🛡️ **Sentinel Edge AI**
 
-### AI Powered Smart Surveillance Platform
+An AI-powered smart surveillance platform featuring:
 
-### Features
-
-✅ Live Camera Monitoring
-
-✅ AI Anomaly Detection
-
-✅ Authentication
-
-✅ Alert Management
-
-✅ Analytics Dashboard
-
-✅ Access Logs
-
-✅ Modern Dashboard
-
----
-
-## Tech Stack
-
-React
-
-Node.js
-
-Express
-
-MongoDB
-
-Supabase
-
-TailwindCSS
-
-TypeScript
-
-Docker
-
-JWT
-
-REST API
-
----
-
-# 📸 Preview
-
-<p align="center">
-
-<img width="900" src="assets/sentinel-dashboard.gif"/>
-
-</p>
-
----
-
-# ⚡ Architecture
-
-<p align="center">
-
-<img width="800" src="assets/architecture.png"/>
-
-</p>
+- 📹 Live Camera Monitoring
+- 🤖 AI Anomaly Detection
+- 🔐 Secure Authentication
+- 📊 Analytics Dashboard
+- 🔔 Real-Time Alerts
+- 📜 Access Logs
+- ☁️ Cloud Ready Architecture
 
 ---
 
 # 💻 Tech Stack
 
-## Languages
+### Languages
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=java"/>
-
-<img src="https://skillicons.dev/icons?i=cpp"/>
-
-<img src="https://skillicons.dev/icons?i=python"/>
-
-<img src="https://skillicons.dev/icons?i=js"/>
-
-<img src="https://skillicons.dev/icons?i=ts"/>
-
+<img src="https://skillicons.dev/icons?i=java,cpp,python,javascript,typescript" />
 </p>
 
----
-
-## Frontend
+### Frontend
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=react"/>
-
-<img src="https://skillicons.dev/icons?i=html"/>
-
-<img src="https://skillicons.dev/icons?i=css"/>
-
-<img src="https://skillicons.dev/icons?i=tailwind"/>
-
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite" />
 </p>
 
----
-
-## Backend
+### Backend
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=nodejs"/>
-
-<img src="https://skillicons.dev/icons?i=express"/>
-
-<img src="https://skillicons.dev/icons?i=mongodb"/>
-
-<img src="https://skillicons.dev/icons?i=mysql"/>
-
-<img src="https://skillicons.dev/icons?i=supabase"/>
-
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,supabase" />
 </p>
 
----
-
-## Tools
+### Tools
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=git"/>
-
-<img src="https://skillicons.dev/icons?i=github"/>
-
-<img src="https://skillicons.dev/icons?i=docker"/>
-
-<img src="https://skillicons.dev/icons?i=vscode"/>
-
-<img src="https://skillicons.dev/icons?i=postman"/>
-
-</p>
-
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight"/>
-
-</p>
-
----
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophy
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=algolia&row=2&column=4"/>
-
-</p>
-
----
-
-# 📈 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg"/>
-
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode" />
 </p>
 
 ---
 
 # 🎯 2026 Goals
 
-- Build Production SaaS
-- Master System Design
-- Learn AWS
-- Contribute to Open Source
-- Crack SDE Internship
-- Solve 500+ DSA Problems
+- 🚀 Build production-ready SaaS applications
+- ☁️ Learn AWS & Cloud Deployment
+- 🧠 Master System Design
+- 🌍 Contribute to Open Source
+- 💼 Secure a Software Development Internship
+- 📚 Solve 500+ DSA Problems
+  ---
+
+# 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Roshan242&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Roshan242&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
-# 📬 Connect
+<div align="center">
 
-<p align="center">
+<img src="https://streak-stats.demolab.com?user=Roshan242&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+# 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Roshan242&theme=tokyo-night&hide_border=true" />
+
+</div>
+
+---
+
+# 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Roshan242&theme=tokyonight&no-frame=true&row=2&column=4" />
+
+</div>
+
+---
+
+# ⭐ Featured Projects
+
+<table>
+
+<tr>
+
+<td width="50%">
+
+### 🛡️ Sentinel Edge AI
+
+AI Powered Smart Surveillance Platform
+
+#### Features
+
+- Live Camera Monitoring
+- AI Anomaly Detection
+- Dashboard
+- Alerts
+- Analytics
+- Authentication
+
+**Tech**
+
+React • Node.js • MongoDB • Supabase • TypeScript
+
+</td>
+
+<td width="50%">
+
+### 🌐 Personal Portfolio
+
+Modern responsive developer portfolio.
+
+#### Planned Features
+
+- Glassmorphism UI
+- Responsive Design
+- Project Showcase
+- Resume Download
+- Contact Form
+
+</td>
+
+</tr>
+
+</table>
+
+---
+
+# 📚 Currently Learning
+
+```text
+✔ Advanced React
+
+✔ Node.js
+
+✔ System Design
+
+✔ Docker
+
+✔ Cloud Deployment
+
+✔ AWS
+
+✔ AI Integration
+```
+
+---
+
+# 💼 Looking For
+
+I'm currently looking for:
+
+- Software Development Internship
+- Full Stack Developer Internship
+- Backend Development Internship
+- Open Source Collaboration
+
+---
+
+# 🤝 Let's Connect
+
+<div align="center">
 
 <a href="mailto:roshanmunda242@gmail.com">
-
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
-
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-
+<a href="https://www.linkedin.com/in/roshanmunda">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-</p>
+<a href="https://github.com/Roshan242">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="#">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
-<p align="center">
+<div align="center">
 
-⭐ Thanks for visiting my profile ⭐
+### ⭐ Thanks for visiting my profile!
 
-</p>
+*"Building software that solves real-world problems."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=150&color=0:2C5364,100:0F2027"/>
+![Profile Views](https://komarev.com/ghpvc/?username=Roshan242&style=for-the-badge&color=0e75b6)
+
+</div>
